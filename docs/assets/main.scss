@@ -3,25 +3,45 @@
 ---
 
 @import "minima";
+//$content-width: 1200px;
 
-// // Custom Masonry Grid
-.masonry-grid {
-  column-count: 3;
-  column-gap: 2rem;
-  margin-top: 2rem;
+// Floors: one section per floor on the home page
+.floor {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #e8e8e8;
 
-  display:block;
+  &:first-of-type {
+    margin-top: 2rem;
+    border-top: none;
+    padding-top: 0;
+  }
 }
 
+.floor-heading {
+  margin-bottom: 0;
+}
+// Custom Masonry Grid (columns are built in home.html so posts read in date order across rows)
+.masonry-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.masonry-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
 
 .masonry-item {
-  
-  //margin-bottom: 1.5rem;
   background: #ffffff;
   padding: 1rem;
   border: 1px solid #e8e8e8;
   border-radius: 4px;
-  display: inline-block;
   width: 100%;
 
   // Responsive image behavior within the container bounds
@@ -34,14 +54,15 @@
   // }
 }
 
+// Narrow screens: a single column. "display: contents" lets the cards
+// be ordered by the inline "order" style set in home.html.
 @media (max-width: 800px) {
   .masonry-grid {
-    column-count: 2;
+    flex-direction: column;
+    gap: 1.5rem;
   }
-}
 
-@media (max-width: 500px) {
-  .masonry-grid {
-    column-count: 1;
+  .masonry-col {
+    display: contents;
   }
 }

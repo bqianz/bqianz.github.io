@@ -3,6 +3,7 @@ layout: post
 title: "Fire and Ice"
 image: /assets/2026-11-15-cringetober-2026/11.png
 tags: digital digitalcolour nct taeyong
+floor: "digitalcolour"
 ---
 
 ![11](/assets/2026-11-15-cringetober-2026/11.png)

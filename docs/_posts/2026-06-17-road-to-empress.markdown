@@ -3,6 +3,7 @@ layout: post
 title:  "Road to Empress"
 image: /assets/2026-06-17-road-to-empress/45_backs.png
 tags: digital colour digitalcolour roadtoempress
+floor: "digitalcolour"
 ---
 ![45_zoom](/assets/2026-06-17-road-to-empress/45_backs_zoom.png)
 

@@ -3,6 +3,7 @@ layout: post
 title: "Neo Culture Insitute of Technology"
 image: /assets/2026-11-15-cringetober-2026/24.png
 tags: digital digitalcolour nct
+floor: "digitalcolour"
 ---
 
 ![24](/assets/2026-11-15-cringetober-2026/24.png)

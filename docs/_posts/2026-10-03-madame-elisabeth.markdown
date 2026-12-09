@@ -3,6 +3,7 @@ layout: post
 title: "Heavy Blush"
 image: /assets/2026-11-15-cringetober-2026/03.jpg
 tags: watercolour traditional
+floor: "watercolour"
 ---
 
 ![03](/assets/2026-11-15-cringetober-2026/03.jpg)

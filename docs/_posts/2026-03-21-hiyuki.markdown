@@ -3,6 +3,7 @@ layout: post
 title:  "Hiyuki Drip"
 image: /assets/2026-03-21-hiyuki/hiyuki.PNG
 tags: wutheringwaves hiyuki digital
+floor: "digitalcolour"
 ---
 
 ![hiyuki](/assets/2026-03-21-hiyuki/hiyuki.PNG)

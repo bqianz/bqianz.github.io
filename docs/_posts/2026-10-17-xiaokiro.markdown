@@ -3,6 +3,7 @@ layout: post
 title: "Xiaokiro"
 image: /assets/2026-11-15-cringetober-2026/17_thumb.png
 tags: digital digitalcolour genshin 
+floor: "digitalcolour"
 ---
 ![17_thumb](/assets/2026-11-15-cringetober-2026/17_thumb.png)
 

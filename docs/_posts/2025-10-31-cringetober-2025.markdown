@@ -3,6 +3,7 @@ layout: post
 title:  "Cringetober 2025 Challenge"
 image: /assets/2025-10-31-cringetober-2025/prompts.jpg
 tags: cringetober cringetober2025 traditional challenge arcane inuyasha wutheringwaves roadtoempress
+floor: "challenge"
 ---
 
 ![Prompts](/assets/2025-10-31-cringetober-2025/prompts.jpg)

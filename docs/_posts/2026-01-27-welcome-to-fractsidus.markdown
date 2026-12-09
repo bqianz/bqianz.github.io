@@ -3,6 +3,7 @@ layout: post
 title:  "Welcome to Fractsidus"
 image: /assets/2026-01-27-welcome-to-fracsidus/fractsidus_zoom.jpg
 tags: wutheringwaves phrolova scar traditional
+floor: "marker"
 ---
 
 ![Scar Phrolova](/assets/2026-01-27-welcome-to-fracsidus/fractsidus_zoom.jpg)

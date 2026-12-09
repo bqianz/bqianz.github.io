@@ -4,6 +4,7 @@ title: Pleinairpril 2026
 image: 
 tags: challenge pleinairpril
 assetPath: /assets/2026-11-24-pleinairpril2026
+floor: "challenge"
 ---
 
 ![07]({{ page.assetPath }}/D07.PNG)
@@ -28,7 +29,7 @@ The concept of plein air painting is peak “romanticizing everyday life” but 
 #### Day 03: Restaurant in Richmond
 - En Plein Air: Yes
 - Time spent: 2.5 hours
-- eference: [1]({{ page.assetPath }}/ref03.jpg)
+- Reference: [1]({{ page.assetPath }}/ref03.jpg)
 
 ![04]({{ page.assetPath }}/D04.PNG)
 #### Day 04: Tiny Salmon

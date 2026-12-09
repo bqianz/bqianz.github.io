@@ -3,6 +3,7 @@ layout: post
 title:  "This movie made me draw yaoi"
 image: /assets/2026-08-22-all-wishes-come-true/binquan.png
 tags: allwishescometrue bingquan digital bnw
+floor: "bw"
 ---
 
 ![BingQuan](/assets/2026-08-22-all-wishes-come-true/binquan.png)
@@ -23,5 +24,5 @@ Here are the reference photos I used:
 - used a watercolor brush to fill in areas, the shading looks unorganized
 - took too long to complete
 
-### Rremember for next time
+### Remember for next time
 - if the goal is to not take too long with a piece, try neater lines and more simple shanding (three values at most)

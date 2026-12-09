@@ -3,6 +3,7 @@ layout: post
 title:  "Digital Ghost"
 image: /assets/2026-02-22-digital-ghost/aemeath.png
 tags: wutheringwaves aemeath digital
+floor: "digitalcolour"
 ---
 
 ![Final Journey With You](/assets/2026-02-22-digital-ghost/aemeath.png)

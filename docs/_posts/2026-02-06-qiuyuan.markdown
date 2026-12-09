@@ -3,6 +3,7 @@ layout: post
 title:  "Calligraphy Qiuyuan"
 image: /assets/2026-02-06-qiuyuan/qiuyuan.jpg
 tags: wutheringwaves qiuyuan traditional caligraphy
+floor: "ink"
 ---
 
 ![Qiuyuan](/assets/2026-02-06-qiuyuan/qiuyuan.jpg)

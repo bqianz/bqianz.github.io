@@ -32,30 +32,85 @@ layout: default
     
   {%- endif -%}
   -->
+
   {%- if site.posts.size > 0 -%}
 
-    <!-- Wrap the list in the masonry-grid class -->
-    <div class="masonry-grid">
-      {%- for post in site.posts -%}
-        <!-- Wrap each individual item in the masonry-item class -->
-        <div class="masonry-item">
-          {%- if site.show_excerpts -%}
-          <a class="post-link" href="{{ post.url | relative_url }}">
-            {{ post.excerpt }}
-          </a>
+    <!-- One section per floor, in the order listed under "floors" in _config.yml -->
+    {%- for floor in site.floors -%}
+
+      <!-- Posts on this floor, newest first -->
+      {%- assign sorted = site.posts | where: "floor", floor.id | sort: "date" | reverse -%}
+
+      {%- if sorted.size > 0 -%}
+
+      <!-- Estimate each post's height and put it in the currently shortest column.
+           Weights are guesses: 100 base + 2 per title character + excerpt length
+           + 400 if the excerpt has an image. Tune these numbers to taste. -->
+      {%- assign h0 = 0 -%}
+      {%- assign h1 = 0 -%}
+      {%- assign h2 = 0 -%}
+      {%- assign picks = "" -%}
+      {%- for post in sorted -%}
+        {%- assign weight = 100 -%}
+        {%- assign title_w = post.title | size | times: 2 -%}
+        {%- assign weight = weight | plus: title_w -%}
+        {%- if site.show_excerpts -%}
+          {%- assign excerpt_w = post.excerpt | strip_html | strip | size -%}
+          {%- assign weight = weight | plus: excerpt_w -%}
+          {%- if post.excerpt contains "<img" -%}
+            {%- assign weight = weight | plus: 400 -%}
           {%- endif -%}
-          <h3>
-            <a class="post-link" href="{{ post.url | relative_url }}">
-              {{ post.title | escape }}
-            </a>
-          </h3>
-          {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-          <span class="post-meta">{{ post.date | date: date_format }}</span>
-        </div>
+        {%- endif -%}
+
+        {%- assign pick = 0 -%}
+        {%- assign best = h0 -%}
+        {%- if h1 < best -%}{%- assign pick = 1 -%}{%- assign best = h1 -%}{%- endif -%}
+        {%- if h2 < best -%}{%- assign pick = 2 -%}{%- endif -%}
+
+        {%- if pick == 0 -%}{%- assign h0 = h0 | plus: weight -%}{%- endif -%}
+        {%- if pick == 1 -%}{%- assign h1 = h1 | plus: weight -%}{%- endif -%}
+        {%- if pick == 2 -%}{%- assign h2 = h2 | plus: weight -%}{%- endif -%}
+
+        {%- assign picks = picks | append: pick | append: "," -%}
       {%- endfor -%}
-    </div>
+      {%- assign picks = picks | split: "," -%}
+
+      <section class="floor">
+        <h2 class="floor-heading">{{ floor.title }}</h2>
+
+        <!-- 3 columns. To change the count, change the (0..2) range and add/remove
+             the matching h-variables and pick logic above. -->
+        <div class="masonry-grid">
+          {%- for col in (0..2) -%}
+            <div class="masonry-col">
+              {%- for post in sorted -%}
+                {%- assign slot = picks[forloop.index0] | plus: 0 -%}
+                {%- if slot == col -%}
+                  <!-- "order" restores date order when the columns collapse on mobile -->
+                  <div class="masonry-item" style="order: {{ forloop.index }};">
+                    {%- if site.show_excerpts -%}
+                    <a class="post-link" href="{{ post.url | relative_url }}">
+                      {{ post.excerpt }}
+                    </a>
+                    {%- endif -%}
+                    <h3>
+                      <a class="post-link" href="{{ post.url | relative_url }}">
+                        {{ post.title | escape }}
+                      </a>
+                    </h3>
+                    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+                    <span class="post-meta">{{ post.date | date: date_format }}</span>
+                  </div>
+                {%- endif -%}
+              {%- endfor -%}
+            </div>
+          {%- endfor -%}
+        </div>
+      </section>
+      {%- endif -%}
+
+    {%- endfor -%}
 
   {%- endif -%}
-
 
 </div>

@@ -3,6 +3,7 @@ layout: post
 title:  "Mayuyu Happy 20th Anniversary"
 image: /assets/2025-12-23-mayuyu/final.jpg
 tags: akb48 mayuyu traditional
+floor: "marker"
 ---
 
 ![Mayuyu](/assets/2025-12-23-mayuyu/final.jpg)

@@ -3,6 +3,7 @@ layout: post
 title: "Idol"
 image: /assets/2026-11-15-cringetober-2026/26.jpg
 tags: markers traditional akb48
+floor: "marker"
 ---
 ![26](/assets/2026-11-15-cringetober-2026/26.jpg)
 

@@ -3,6 +3,7 @@ layout: post
 title: "Comic: My Girlfriend Got a Haircut"
 image: /assets/2026-11-15-cringetober-2026/gf3.PNG
 tags: bnw comic digital oc
+floor: "bw"
 ---
 
 ![gf1](/assets/2026-11-15-cringetober-2026/gf1.PNG)

@@ -3,6 +3,7 @@ layout: post
 title: "Ice Queen"
 image: /assets/2026-11-15-cringetober-2026/25.jpg
 tags: watercolour traditional frozen
+floor: "watercolour"
 ---
 ![25](/assets/2026-11-15-cringetober-2026/25.jpg)
 

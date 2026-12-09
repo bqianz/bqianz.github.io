@@ -54,3 +54,17 @@ show_excerpts: true
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+floors:
+  - id: "digitalcolour"
+    title: "Floor: Digital Colour"
+  - id: "marker"
+    title: "Floor: Markers"
+  - id: "bw"
+    title: "Floor: Black and White"
+  - id: "watercolour"
+    title: "Floor: Watercolour"
+  - id: "ink"
+    title: "Floor: Chinese Ink"
+  - id: "challenge"
+    title: "Floor: Challenge"
