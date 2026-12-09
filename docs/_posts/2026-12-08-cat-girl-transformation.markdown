@@ -9,7 +9,7 @@ p: /assets/2026-12-08-cat-girl-transformation/
 
 ![catgirl]({{page.p}}catgirl.PNG)
 
-![cat]({{page.p}}cat.PNG)
+![cat]({{page.p}}cat.png)
 
 ![gif]({{page.p}}transformation.GIF)
 
